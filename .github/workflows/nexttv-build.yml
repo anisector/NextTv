@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'NextTv-v0.22.0-subtitle-panel.zip'
+      - 'NextTv-subtitle-settings-relocated.zip'
       - '.github/workflows/nexttv-build.yml'
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
       - name: Extract source
         run: |
           mkdir project
-          unzip -q NextTv-v0.22.0-subtitle-panel.zip -d project
+          unzip -q NextTv-subtitle-settings-relocated.zip -d project
           chmod +x project/gradlew
       - name: Build debug APK
         working-directory: project
